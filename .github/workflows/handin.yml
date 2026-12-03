@@ -1,0 +1,44 @@
+name: Package HW2 submission
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          lfs: true
+          persist-credentials: false
+
+      - name: Verify hand-in files and rebuild the offline archive
+        run: |
+          python verify.py
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          from zipfile import ZipFile, ZipInfo
+
+          manifest = Path("SHA256SUMS.txt")
+          files = [line.split("  ", 1)[1] for line in manifest.read_text().splitlines()]
+          with ZipFile("HW2_Nazarov.zip", "w") as archive:
+              for name in sorted([*files, manifest.name]):
+                  entry = ZipInfo("proj2/" + name, date_time=(2026, 12, 3, 0, 0, 0))
+                  entry.create_system = 3
+                  entry.external_attr = 0o100644 << 16
+                  with open(name, "rb") as source, archive.open(entry, "w") as target:
+                      shutil.copyfileobj(source, target, 1024 * 1024)
+          PY
+          python verify.py HW2_Nazarov.zip
+          echo "753972a3e6a50f4285b9b1999d48cac816ea730e6b92aa39bf6d86b8ff98d4b5  HW2_Nazarov.zip" | sha256sum -c -
+
+      - name: Upload verified ZIP to draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh release view hw2-v1 --json isDraft --jq .isDraft)" = true
+          gh release upload hw2-v1 HW2_Nazarov.zip
