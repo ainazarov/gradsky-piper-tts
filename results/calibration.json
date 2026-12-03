@@ -1,0 +1,83 @@
+{
+  "validation": "data/validation.jsonl",
+  "original_checkpoint_sha256": "6f4fc2e983a514f5d1818452f10473858ccb487d2bd5ec799e1dde70ddb02d06",
+  "base_sha256": "8a8e1d945bee6c2a7050dd99c3bca24cae4b02adb0d120a135d220079e78601d",
+  "order": [
+    "duration",
+    "flow",
+    "decoder"
+  ],
+  "maximum_wer": 0.25,
+  "minimum_cosine": 0.25449558324180543,
+  "criterion": "lowest validation WER among passing profiles, then highest speaker cosine",
+  "profiles": {
+    "trained": {
+      "utterances": 16,
+      "words": 85,
+      "errors": 32,
+      "wer": 0.3764705882352941,
+      "mean_cosine": 0.40483505465090275
+    },
+    "uniform_50": {
+      "weights": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "utterances": 16,
+      "words": 85,
+      "errors": 16,
+      "wer": 0.18823529411764706,
+      "mean_cosine": 0.16722895298153162
+    },
+    "uniform_70": {
+      "weights": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "utterances": 16,
+      "words": 85,
+      "errors": 22,
+      "wer": 0.25882352941176473,
+      "mean_cosine": 0.31411370635032654
+    },
+    "decoder_100": {
+      "weights": [
+        0.0,
+        0.35,
+        1.0
+      ],
+      "utterances": 16,
+      "words": 85,
+      "errors": 14,
+      "wer": 0.16470588235294117,
+      "mean_cosine": 0.3005061559379101
+    },
+    "decoder_75": {
+      "weights": [
+        0.0,
+        0.35,
+        0.75
+      ],
+      "utterances": 16,
+      "words": 85,
+      "errors": 16,
+      "wer": 0.18823529411764706,
+      "mean_cosine": 0.16624483466148376
+    },
+    "decoder_50": {
+      "weights": [
+        0.0,
+        0.35,
+        0.5
+      ],
+      "utterances": 16,
+      "words": 85,
+      "errors": 13,
+      "wer": 0.15294117647058825,
+      "mean_cosine": 0.1397566432133317
+    }
+  },
+  "selected": "decoder_100"
+}

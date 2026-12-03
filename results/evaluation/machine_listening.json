@@ -1,0 +1,52 @@
+{
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "prompt": "Listen to this single clip. Briefly describe the voice you hear, the pacing and any audible distortions or unnatural sounds. Mention a concrete feature of the sound you heard. Do not guess the identity of the speaker or how the clip was made. Answer in English in two sentences.",
+  "device": "cpu",
+  "torch": "2.13.0+cu126",
+  "transformers": "4.57.6",
+  "notes": [
+    {
+      "wav": "data/reference/evaluation.wav",
+      "sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "note": "The voice is that of a man speaking. The pacing is steady, and there are no audible distortions or unnatural sounds. A concrete feature of the sound is the presence of breathing sounds.",
+      "raw_generated": "The voice is that of a man speaking. The pacing is steady, and there are no audible distortions or unnatural sounds. A concrete feature of the sound is the presence of breathing sounds."
+    },
+    {
+      "wav": "results/evaluation/examples/best_adapted_test_test_0018.wav",
+      "sha256": "19d50f7d85f36a0717b4203b925f10a850dc23623ebdde8ff9a6ed0734b4ab00",
+      "note": "The voice is that of a man speaking in a neutral tone. The pacing is steady, without any noticeable distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other thoughts or questions about this, feel free to share.",
+      "raw_generated": "The voice is that of a man speaking in a neutral tone. The pacing is steady, without any noticeable distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other thoughts or questions about this, feel free to share."
+    },
+    {
+      "wav": "results/evaluation/examples/best_base_test_test_0018.wav",
+      "sha256": "76c343d9cd1d522e945d6627ce11b8b70ed977ae3d549232503bb3f29f180f0f",
+      "note": "The voice is that of a male. The pacing is steady and even. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask.",
+      "raw_generated": "The voice is that of a male. The pacing is steady and even. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask."
+    },
+    {
+      "wav": "results/evaluation/examples/median_adapted_test_test_0007.wav",
+      "sha256": "c24643cd6a8f24aed012c89fe2e2e54d0f6510a00025e22685c016afbe87fe17",
+      "note": "The voice is clear and steady. The pacing is even, without any noticeable pauses or rushed sections. A concrete feature of the sound is the consistent pitch and tone throughout. What do you think about this description? Do you have any other questions about it?",
+      "raw_generated": "The voice is clear and steady. The pacing is even, without any noticeable pauses or rushed sections. A concrete feature of the sound is the consistent pitch and tone throughout. What do you think about this description? Do you have any other questions about it?"
+    },
+    {
+      "wav": "results/evaluation/examples/median_base_test_test_0007.wav",
+      "sha256": "1d793518fab39c539fa6298f5ce998b610dcd38d894f946eb2a66fabb968552e",
+      "note": "The voice is clear and steady. The pacing is even, without any noticeable pauses or rushed sections. A concrete feature of the sound is the distinct, unobstructed quality of the voice. What do you think about this description? Do you have any other questions about it?",
+      "raw_generated": "The voice is clear and steady. The pacing is even, without any noticeable pauses or rushed sections. A concrete feature of the sound is the distinct, unobstructed quality of the voice. What do you think about this description? Do you have any other questions about it?"
+    },
+    {
+      "wav": "results/evaluation/examples/hardest_adapted_test_test_0035.wav",
+      "sha256": "b4faffd5126acb52e78af53ed73b3183adcb9a6452dab055d89646ceb3e76e97",
+      "note": "The voice is that of a male. The pacing is steady and measured. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask.",
+      "raw_generated": "The voice is that of a male. The pacing is steady and measured. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask."
+    },
+    {
+      "wav": "results/evaluation/examples/hardest_base_test_test_0035.wav",
+      "sha256": "87add2c268215e9f259bd5352753174d5850fa862282f87813ed7b97c216ad31",
+      "note": "The voice is that of a male. The pacing is steady and measured. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask.",
+      "raw_generated": "The voice is that of a male. The pacing is steady and measured. There are no audible distortions or unnatural sounds. A concrete feature of the sound is the clear enunciation of the words. If you have any other questions about this, feel free to ask."
+    }
+  ]
+}

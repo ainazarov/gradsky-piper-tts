@@ -1,0 +1,34 @@
+{
+  "train": {
+    "count": 320,
+    "seconds": 832.061,
+    "min_seconds": 1.69506,
+    "max_seconds": 3.52943,
+    "min_rms": 0.124951,
+    "max_peak": 0.890015
+  },
+  "validation": {
+    "count": 16,
+    "seconds": 42.7857,
+    "min_seconds": 2.24073,
+    "max_seconds": 3.39011,
+    "min_rms": 0.125304,
+    "max_peak": 0.889984
+  },
+  "test": {
+    "text_count": 100
+  },
+  "environment": {
+    "python": "3.11.10 | packaged by conda-forge | (main, Oct 16 2024, 01:27:36) [GCC 13.3.0]",
+    "cuda": "12.6",
+    "gpu": "Tesla V100-PCIE-32GB",
+    "packages": {
+      "torch": "2.13.0+cu126",
+      "numpy": "1.26.4",
+      "scipy": "1.15.2",
+      "soundfile": "0.13.1",
+      "requests": "2.34.2",
+      "omegaconf": "2.3.0"
+    }
+  }
+}

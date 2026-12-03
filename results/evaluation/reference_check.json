@@ -1,0 +1,15 @@
+{
+  "conditioning_sha256": "a0df3a3c1d4a828dfaa62a06e5c2d9b6cd144536909dbb14cae62da6c78be2a1",
+  "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+  "conditioning_f0": {
+    "median_hz": 119.45643590191611,
+    "voiced_frames": 780,
+    "total_frames": 1396
+  },
+  "reference_f0": {
+    "median_hz": 123.48387056909974,
+    "voiced_frames": 762,
+    "total_frames": 1196
+  },
+  "same_recording_cosine": 0.8232232928276062
+}

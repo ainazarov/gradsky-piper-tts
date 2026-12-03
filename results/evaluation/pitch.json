@@ -1,0 +1,3563 @@
+{
+  "parselmouth": "0.4.6",
+  "praat": "6.1.38",
+  "pitch_floor_hz": 60,
+  "pitch_ceiling_hz": 450,
+  "step_s": 0.01,
+  "references": {
+    "conditioning": {
+      "median_hz": 119.45643590191611,
+      "voiced_frames": 780,
+      "total_frames": 1396
+    },
+    "evaluation": {
+      "median_hz": 123.48387056909974,
+      "voiced_frames": 762,
+      "total_frames": 1196
+    }
+  },
+  "conditions": {
+    "teacher_train": {
+      "n": 100,
+      "median_hz": 125.47811379032804,
+      "quartiles_hz": [
+        123.21038847203307,
+        128.00637057617735
+      ]
+    },
+    "base_train": {
+      "n": 100,
+      "median_hz": 176.94243112920353,
+      "quartiles_hz": [
+        172.18121172278475,
+        183.20390305546928
+      ]
+    },
+    "adapted_train": {
+      "n": 100,
+      "median_hz": 165.77805924933057,
+      "quartiles_hz": [
+        158.96672328539515,
+        172.09060590889865
+      ]
+    },
+    "base_test": {
+      "n": 100,
+      "median_hz": 175.35959917300607,
+      "quartiles_hz": [
+        171.28894625363586,
+        179.2938259895171
+      ]
+    },
+    "adapted_test": {
+      "n": 100,
+      "median_hz": 163.769424967809,
+      "quartiles_hz": [
+        159.36397669857683,
+        170.34815091889294
+      ]
+    }
+  },
+  "items": [
+    {
+      "condition": "teacher_train",
+      "id": "train_0001",
+      "median_hz": 121.58845189170549,
+      "voiced_frames": 148,
+      "total_frames": 235
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0002",
+      "median_hz": 123.46033134694925,
+      "voiced_frames": 172,
+      "total_frames": 230
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0003",
+      "median_hz": 123.5357892725118,
+      "voiced_frames": 174,
+      "total_frames": 269
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0008",
+      "median_hz": 129.04640454826605,
+      "voiced_frames": 160,
+      "total_frames": 254
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0011",
+      "median_hz": 119.78975627107751,
+      "voiced_frames": 151,
+      "total_frames": 217
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0014",
+      "median_hz": 131.1061797746022,
+      "voiced_frames": 182,
+      "total_frames": 325
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0018",
+      "median_hz": 137.08339911679735,
+      "voiced_frames": 155,
+      "total_frames": 273
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0022",
+      "median_hz": 125.8643586708672,
+      "voiced_frames": 200,
+      "total_frames": 311
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0024",
+      "median_hz": 128.81176201572788,
+      "voiced_frames": 190,
+      "total_frames": 315
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0026",
+      "median_hz": 120.5733996584208,
+      "voiced_frames": 177,
+      "total_frames": 266
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0027",
+      "median_hz": 131.21877108205737,
+      "voiced_frames": 169,
+      "total_frames": 280
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0033",
+      "median_hz": 124.71077341327695,
+      "voiced_frames": 149,
+      "total_frames": 220
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0034",
+      "median_hz": 126.39545333186194,
+      "voiced_frames": 167,
+      "total_frames": 230
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0035",
+      "median_hz": 123.60246383184662,
+      "voiced_frames": 136,
+      "total_frames": 200
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0036",
+      "median_hz": 132.27133131519486,
+      "voiced_frames": 260,
+      "total_frames": 338
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0042",
+      "median_hz": 124.71045108148672,
+      "voiced_frames": 159,
+      "total_frames": 244
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0045",
+      "median_hz": 123.72902869929436,
+      "voiced_frames": 140,
+      "total_frames": 221
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0048",
+      "median_hz": 115.40719195844324,
+      "voiced_frames": 142,
+      "total_frames": 198
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0049",
+      "median_hz": 127.98743813182278,
+      "voiced_frames": 168,
+      "total_frames": 245
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0051",
+      "median_hz": 123.74317769609206,
+      "voiced_frames": 176,
+      "total_frames": 249
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0053",
+      "median_hz": 125.75684146587336,
+      "voiced_frames": 197,
+      "total_frames": 264
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0068",
+      "median_hz": 126.63600813580288,
+      "voiced_frames": 209,
+      "total_frames": 312
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0071",
+      "median_hz": 122.30529768843847,
+      "voiced_frames": 167,
+      "total_frames": 253
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0073",
+      "median_hz": 131.15805508653887,
+      "voiced_frames": 176,
+      "total_frames": 254
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0080",
+      "median_hz": 123.53702600050367,
+      "voiced_frames": 188,
+      "total_frames": 295
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0084",
+      "median_hz": 127.08929667278798,
+      "voiced_frames": 181,
+      "total_frames": 240
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0085",
+      "median_hz": 131.63689882710048,
+      "voiced_frames": 163,
+      "total_frames": 232
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0086",
+      "median_hz": 125.85728030214052,
+      "voiced_frames": 206,
+      "total_frames": 292
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0087",
+      "median_hz": 128.2921701769253,
+      "voiced_frames": 176,
+      "total_frames": 264
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0088",
+      "median_hz": 120.3410184500868,
+      "voiced_frames": 182,
+      "total_frames": 265
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0096",
+      "median_hz": 125.42826564109765,
+      "voiced_frames": 180,
+      "total_frames": 264
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0100",
+      "median_hz": 120.76878595117589,
+      "voiced_frames": 158,
+      "total_frames": 231
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0101",
+      "median_hz": 123.42200660056574,
+      "voiced_frames": 142,
+      "total_frames": 220
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0106",
+      "median_hz": 122.9254190025756,
+      "voiced_frames": 171,
+      "total_frames": 238
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0111",
+      "median_hz": 126.63836165225372,
+      "voiced_frames": 211,
+      "total_frames": 297
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0114",
+      "median_hz": 127.9725431908977,
+      "voiced_frames": 139,
+      "total_frames": 199
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0115",
+      "median_hz": 130.77241989543452,
+      "voiced_frames": 137,
+      "total_frames": 234
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0117",
+      "median_hz": 126.32906933396583,
+      "voiced_frames": 144,
+      "total_frames": 267
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0120",
+      "median_hz": 131.03581256841943,
+      "voiced_frames": 169,
+      "total_frames": 247
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0121",
+      "median_hz": 117.92889785624726,
+      "voiced_frames": 156,
+      "total_frames": 211
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0124",
+      "median_hz": 124.780182831508,
+      "voiced_frames": 176,
+      "total_frames": 296
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0125",
+      "median_hz": 120.7794318283129,
+      "voiced_frames": 149,
+      "total_frames": 235
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0126",
+      "median_hz": 121.85217263534564,
+      "voiced_frames": 201,
+      "total_frames": 295
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0130",
+      "median_hz": 125.49499897350188,
+      "voiced_frames": 148,
+      "total_frames": 286
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0131",
+      "median_hz": 127.61828950910957,
+      "voiced_frames": 165,
+      "total_frames": 277
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0132",
+      "median_hz": 123.08116348149817,
+      "voiced_frames": 150,
+      "total_frames": 253
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0133",
+      "median_hz": 119.30404967005447,
+      "voiced_frames": 234,
+      "total_frames": 272
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0135",
+      "median_hz": 128.063167909241,
+      "voiced_frames": 147,
+      "total_frames": 242
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0136",
+      "median_hz": 126.12680651147934,
+      "voiced_frames": 167,
+      "total_frames": 249
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0148",
+      "median_hz": 126.9845240194371,
+      "voiced_frames": 185,
+      "total_frames": 273
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0149",
+      "median_hz": 124.95867301664394,
+      "voiced_frames": 179,
+      "total_frames": 252
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0154",
+      "median_hz": 130.94692555082673,
+      "voiced_frames": 145,
+      "total_frames": 250
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0158",
+      "median_hz": 125.3012083550417,
+      "voiced_frames": 156,
+      "total_frames": 242
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0162",
+      "median_hz": 127.66148998244029,
+      "voiced_frames": 180,
+      "total_frames": 251
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0171",
+      "median_hz": 124.7515474476186,
+      "voiced_frames": 234,
+      "total_frames": 307
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0172",
+      "median_hz": 124.90226157659649,
+      "voiced_frames": 175,
+      "total_frames": 263
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0177",
+      "median_hz": 124.88124781148494,
+      "voiced_frames": 188,
+      "total_frames": 257
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0180",
+      "median_hz": 124.88269382063987,
+      "voiced_frames": 226,
+      "total_frames": 329
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0181",
+      "median_hz": 125.93296937882123,
+      "voiced_frames": 150,
+      "total_frames": 269
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0187",
+      "median_hz": 127.41726808185247,
+      "voiced_frames": 154,
+      "total_frames": 243
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0193",
+      "median_hz": 117.84273207843893,
+      "voiced_frames": 198,
+      "total_frames": 285
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0198",
+      "median_hz": 126.25752514993806,
+      "voiced_frames": 180,
+      "total_frames": 257
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0201",
+      "median_hz": 130.6520090258282,
+      "voiced_frames": 195,
+      "total_frames": 318
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0202",
+      "median_hz": 123.89824458134774,
+      "voiced_frames": 175,
+      "total_frames": 277
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0205",
+      "median_hz": 123.47883809251137,
+      "voiced_frames": 204,
+      "total_frames": 282
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0206",
+      "median_hz": 113.95185907270343,
+      "voiced_frames": 148,
+      "total_frames": 217
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0210",
+      "median_hz": 125.72099378137872,
+      "voiced_frames": 137,
+      "total_frames": 231
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0217",
+      "median_hz": 129.6507432500165,
+      "voiced_frames": 203,
+      "total_frames": 316
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0223",
+      "median_hz": 128.64574175681958,
+      "voiced_frames": 164,
+      "total_frames": 270
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0224",
+      "median_hz": 124.66314557503222,
+      "voiced_frames": 112,
+      "total_frames": 214
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0226",
+      "median_hz": 125.17833638080347,
+      "voiced_frames": 183,
+      "total_frames": 263
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0234",
+      "median_hz": 120.6957766061702,
+      "voiced_frames": 169,
+      "total_frames": 282
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0235",
+      "median_hz": 128.57924599860945,
+      "voiced_frames": 221,
+      "total_frames": 319
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0236",
+      "median_hz": 123.71009133647406,
+      "voiced_frames": 164,
+      "total_frames": 261
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0241",
+      "median_hz": 116.1573136559486,
+      "voiced_frames": 180,
+      "total_frames": 275
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0242",
+      "median_hz": 123.89597385335806,
+      "voiced_frames": 159,
+      "total_frames": 236
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0244",
+      "median_hz": 120.57679655426455,
+      "voiced_frames": 168,
+      "total_frames": 252
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0247",
+      "median_hz": 127.83103010555314,
+      "voiced_frames": 154,
+      "total_frames": 230
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0249",
+      "median_hz": 129.91782127779499,
+      "voiced_frames": 158,
+      "total_frames": 237
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0250",
+      "median_hz": 130.0638645142006,
+      "voiced_frames": 157,
+      "total_frames": 246
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0252",
+      "median_hz": 127.52209420197099,
+      "voiced_frames": 211,
+      "total_frames": 340
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0261",
+      "median_hz": 122.55678366854707,
+      "voiced_frames": 181,
+      "total_frames": 292
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0263",
+      "median_hz": 127.78671203967492,
+      "voiced_frames": 115,
+      "total_frames": 186
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0268",
+      "median_hz": 131.67411998480358,
+      "voiced_frames": 125,
+      "total_frames": 232
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0269",
+      "median_hz": 120.99134241618832,
+      "voiced_frames": 180,
+      "total_frames": 278
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0272",
+      "median_hz": 123.25346346887804,
+      "voiced_frames": 196,
+      "total_frames": 247
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0278",
+      "median_hz": 125.4612286071542,
+      "voiced_frames": 224,
+      "total_frames": 333
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0279",
+      "median_hz": 121.24095451505252,
+      "voiced_frames": 142,
+      "total_frames": 236
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0287",
+      "median_hz": 126.23628577759798,
+      "voiced_frames": 151,
+      "total_frames": 232
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0290",
+      "median_hz": 121.88971959474947,
+      "voiced_frames": 164,
+      "total_frames": 221
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0293",
+      "median_hz": 126.23573635138112,
+      "voiced_frames": 229,
+      "total_frames": 295
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0295",
+      "median_hz": 118.97475526073838,
+      "voiced_frames": 204,
+      "total_frames": 274
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0297",
+      "median_hz": 115.58379758243935,
+      "voiced_frames": 137,
+      "total_frames": 214
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0298",
+      "median_hz": 129.8069539107737,
+      "voiced_frames": 181,
+      "total_frames": 241
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0299",
+      "median_hz": 130.81405036451633,
+      "voiced_frames": 144,
+      "total_frames": 236
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0307",
+      "median_hz": 127.16313642900384,
+      "voiced_frames": 163,
+      "total_frames": 244
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0308",
+      "median_hz": 128.94061633448047,
+      "voiced_frames": 165,
+      "total_frames": 242
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0309",
+      "median_hz": 135.7739479032881,
+      "voiced_frames": 137,
+      "total_frames": 242
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0312",
+      "median_hz": 119.65373630241189,
+      "voiced_frames": 152,
+      "total_frames": 259
+    },
+    {
+      "condition": "teacher_train",
+      "id": "train_0319",
+      "median_hz": 128.09515045148214,
+      "voiced_frames": 144,
+      "total_frames": 240
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0001",
+      "median_hz": 172.92860267737723,
+      "voiced_frames": 154,
+      "total_frames": 240
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0002",
+      "median_hz": 181.8054190249305,
+      "voiced_frames": 184,
+      "total_frames": 254
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0003",
+      "median_hz": 169.30787614828608,
+      "voiced_frames": 171,
+      "total_frames": 231
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0008",
+      "median_hz": 176.8000955678823,
+      "voiced_frames": 175,
+      "total_frames": 300
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0011",
+      "median_hz": 199.4877493092613,
+      "voiced_frames": 136,
+      "total_frames": 203
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0014",
+      "median_hz": 176.3358461382638,
+      "voiced_frames": 157,
+      "total_frames": 279
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0018",
+      "median_hz": 170.94551255354696,
+      "voiced_frames": 158,
+      "total_frames": 329
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0022",
+      "median_hz": 179.68856591686966,
+      "voiced_frames": 218,
+      "total_frames": 353
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0024",
+      "median_hz": 183.979549215882,
+      "voiced_frames": 158,
+      "total_frames": 272
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0026",
+      "median_hz": 172.62769299206732,
+      "voiced_frames": 187,
+      "total_frames": 285
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0027",
+      "median_hz": 172.87616299824464,
+      "voiced_frames": 144,
+      "total_frames": 258
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0033",
+      "median_hz": 178.57549719881433,
+      "voiced_frames": 156,
+      "total_frames": 223
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0034",
+      "median_hz": 158.20035023718265,
+      "voiced_frames": 160,
+      "total_frames": 271
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0035",
+      "median_hz": 172.07207521284832,
+      "voiced_frames": 136,
+      "total_frames": 208
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0036",
+      "median_hz": 171.31497064728052,
+      "voiced_frames": 275,
+      "total_frames": 329
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0042",
+      "median_hz": 180.2605122101919,
+      "voiced_frames": 160,
+      "total_frames": 229
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0045",
+      "median_hz": 186.9684253058232,
+      "voiced_frames": 131,
+      "total_frames": 208
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0048",
+      "median_hz": 189.5980970783814,
+      "voiced_frames": 142,
+      "total_frames": 195
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0049",
+      "median_hz": 183.0020705099802,
+      "voiced_frames": 154,
+      "total_frames": 236
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0051",
+      "median_hz": 179.1510629661045,
+      "voiced_frames": 171,
+      "total_frames": 209
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0053",
+      "median_hz": 167.2870903977011,
+      "voiced_frames": 216,
+      "total_frames": 310
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0068",
+      "median_hz": 184.92418780368254,
+      "voiced_frames": 209,
+      "total_frames": 279
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0071",
+      "median_hz": 178.20441074647562,
+      "voiced_frames": 178,
+      "total_frames": 252
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0073",
+      "median_hz": 212.0418268286436,
+      "voiced_frames": 190,
+      "total_frames": 293
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0080",
+      "median_hz": 172.86313145957726,
+      "voiced_frames": 194,
+      "total_frames": 324
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0084",
+      "median_hz": 172.21759055943022,
+      "voiced_frames": 196,
+      "total_frames": 274
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0085",
+      "median_hz": 196.37229231278482,
+      "voiced_frames": 163,
+      "total_frames": 236
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0086",
+      "median_hz": 174.94249898692217,
+      "voiced_frames": 203,
+      "total_frames": 301
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0087",
+      "median_hz": 173.62856192794683,
+      "voiced_frames": 177,
+      "total_frames": 258
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0088",
+      "median_hz": 167.98097674177117,
+      "voiced_frames": 174,
+      "total_frames": 238
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0096",
+      "median_hz": 186.83712493681446,
+      "voiced_frames": 174,
+      "total_frames": 251
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0100",
+      "median_hz": 189.15027201612406,
+      "voiced_frames": 158,
+      "total_frames": 267
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0101",
+      "median_hz": 189.64078890919453,
+      "voiced_frames": 122,
+      "total_frames": 214
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0106",
+      "median_hz": 173.95583522460038,
+      "voiced_frames": 175,
+      "total_frames": 247
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0111",
+      "median_hz": 173.52024355618582,
+      "voiced_frames": 193,
+      "total_frames": 258
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0114",
+      "median_hz": 173.1634169399095,
+      "voiced_frames": 144,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0115",
+      "median_hz": 170.9434820940547,
+      "voiced_frames": 150,
+      "total_frames": 249
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0117",
+      "median_hz": 180.26714982219465,
+      "voiced_frames": 149,
+      "total_frames": 322
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0120",
+      "median_hz": 177.57939460865407,
+      "voiced_frames": 174,
+      "total_frames": 235
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0121",
+      "median_hz": 178.66754464594896,
+      "voiced_frames": 165,
+      "total_frames": 223
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0124",
+      "median_hz": 181.34183846795057,
+      "voiced_frames": 193,
+      "total_frames": 332
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0125",
+      "median_hz": 176.34764908654154,
+      "voiced_frames": 153,
+      "total_frames": 221
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0126",
+      "median_hz": 173.85072247442355,
+      "voiced_frames": 194,
+      "total_frames": 267
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0130",
+      "median_hz": 181.16730725799243,
+      "voiced_frames": 172,
+      "total_frames": 326
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0131",
+      "median_hz": 172.85130068217154,
+      "voiced_frames": 175,
+      "total_frames": 309
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0132",
+      "median_hz": 207.65518751679568,
+      "voiced_frames": 145,
+      "total_frames": 214
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0133",
+      "median_hz": 169.78080439975614,
+      "voiced_frames": 222,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0135",
+      "median_hz": 183.62782765822524,
+      "voiced_frames": 159,
+      "total_frames": 269
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0136",
+      "median_hz": 155.07893141162347,
+      "voiced_frames": 175,
+      "total_frames": 251
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0148",
+      "median_hz": 178.6488320970847,
+      "voiced_frames": 193,
+      "total_frames": 281
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0149",
+      "median_hz": 168.03386232968268,
+      "voiced_frames": 176,
+      "total_frames": 252
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0154",
+      "median_hz": 190.33071807594405,
+      "voiced_frames": 128,
+      "total_frames": 238
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0158",
+      "median_hz": 186.91859431455205,
+      "voiced_frames": 159,
+      "total_frames": 238
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0162",
+      "median_hz": 165.10553386270135,
+      "voiced_frames": 184,
+      "total_frames": 315
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0171",
+      "median_hz": 167.371350535159,
+      "voiced_frames": 222,
+      "total_frames": 309
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0172",
+      "median_hz": 183.9618986437315,
+      "voiced_frames": 179,
+      "total_frames": 253
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0177",
+      "median_hz": 178.843760751273,
+      "voiced_frames": 196,
+      "total_frames": 238
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0180",
+      "median_hz": 175.3112097124113,
+      "voiced_frames": 228,
+      "total_frames": 309
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0181",
+      "median_hz": 182.61782182066844,
+      "voiced_frames": 151,
+      "total_frames": 258
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0187",
+      "median_hz": 161.62050437539617,
+      "voiced_frames": 143,
+      "total_frames": 225
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0193",
+      "median_hz": 175.31223945322213,
+      "voiced_frames": 193,
+      "total_frames": 309
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0198",
+      "median_hz": 168.9700698076449,
+      "voiced_frames": 161,
+      "total_frames": 222
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0201",
+      "median_hz": 172.6178775869036,
+      "voiced_frames": 172,
+      "total_frames": 379
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0202",
+      "median_hz": 172.89899242271312,
+      "voiced_frames": 159,
+      "total_frames": 236
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0205",
+      "median_hz": 184.1845586444963,
+      "voiced_frames": 191,
+      "total_frames": 263
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0206",
+      "median_hz": 172.22501139265444,
+      "voiced_frames": 158,
+      "total_frames": 239
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0210",
+      "median_hz": 161.4168404545614,
+      "voiced_frames": 158,
+      "total_frames": 249
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0217",
+      "median_hz": 184.47818380684885,
+      "voiced_frames": 209,
+      "total_frames": 314
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0223",
+      "median_hz": 167.21001881494348,
+      "voiced_frames": 143,
+      "total_frames": 246
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0224",
+      "median_hz": 182.2458825065755,
+      "voiced_frames": 122,
+      "total_frames": 237
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0226",
+      "median_hz": 183.0293487801798,
+      "voiced_frames": 167,
+      "total_frames": 225
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0234",
+      "median_hz": 169.361586143923,
+      "voiced_frames": 182,
+      "total_frames": 321
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0235",
+      "median_hz": 165.38458649104973,
+      "voiced_frames": 239,
+      "total_frames": 418
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0236",
+      "median_hz": 176.59154993160806,
+      "voiced_frames": 159,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0241",
+      "median_hz": 174.22202695563553,
+      "voiced_frames": 185,
+      "total_frames": 282
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0242",
+      "median_hz": 180.0987872672996,
+      "voiced_frames": 149,
+      "total_frames": 231
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0244",
+      "median_hz": 171.76198088563868,
+      "voiced_frames": 175,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0247",
+      "median_hz": 173.31000711378863,
+      "voiced_frames": 174,
+      "total_frames": 244
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0249",
+      "median_hz": 194.34015587302497,
+      "voiced_frames": 163,
+      "total_frames": 245
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0250",
+      "median_hz": 175.09005725099806,
+      "voiced_frames": 189,
+      "total_frames": 319
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0252",
+      "median_hz": 188.69659241483163,
+      "voiced_frames": 201,
+      "total_frames": 310
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0261",
+      "median_hz": 163.55027957612344,
+      "voiced_frames": 218,
+      "total_frames": 301
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0263",
+      "median_hz": 183.06259485455064,
+      "voiced_frames": 124,
+      "total_frames": 229
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0268",
+      "median_hz": 185.48242491392605,
+      "voiced_frames": 112,
+      "total_frames": 231
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0269",
+      "median_hz": 186.5176659177327,
+      "voiced_frames": 172,
+      "total_frames": 246
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0272",
+      "median_hz": 159.70990339020216,
+      "voiced_frames": 161,
+      "total_frames": 206
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0278",
+      "median_hz": 204.35299406874438,
+      "voiced_frames": 241,
+      "total_frames": 348
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0279",
+      "median_hz": 166.61868884014694,
+      "voiced_frames": 139,
+      "total_frames": 231
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0287",
+      "median_hz": 174.0452660920206,
+      "voiced_frames": 156,
+      "total_frames": 231
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0290",
+      "median_hz": 177.08476669052476,
+      "voiced_frames": 168,
+      "total_frames": 243
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0293",
+      "median_hz": 178.25834783651334,
+      "voiced_frames": 228,
+      "total_frames": 304
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0295",
+      "median_hz": 177.45738713697344,
+      "voiced_frames": 197,
+      "total_frames": 261
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0297",
+      "median_hz": 180.41584612350363,
+      "voiced_frames": 136,
+      "total_frames": 258
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0298",
+      "median_hz": 177.2508159557196,
+      "voiced_frames": 181,
+      "total_frames": 221
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0299",
+      "median_hz": 193.3704384781341,
+      "voiced_frames": 162,
+      "total_frames": 281
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0307",
+      "median_hz": 170.82261406006165,
+      "voiced_frames": 159,
+      "total_frames": 221
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0308",
+      "median_hz": 186.28734754001655,
+      "voiced_frames": 176,
+      "total_frames": 274
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0309",
+      "median_hz": 184.6450361541879,
+      "voiced_frames": 130,
+      "total_frames": 227
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0312",
+      "median_hz": 178.09561236401387,
+      "voiced_frames": 161,
+      "total_frames": 257
+    },
+    {
+      "condition": "base_train",
+      "id": "train_0319",
+      "median_hz": 171.03687887249137,
+      "voiced_frames": 141,
+      "total_frames": 227
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0001",
+      "median_hz": 164.50812601735402,
+      "voiced_frames": 166,
+      "total_frames": 240
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0002",
+      "median_hz": 171.75417873409737,
+      "voiced_frames": 185,
+      "total_frames": 254
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0003",
+      "median_hz": 157.67285007757593,
+      "voiced_frames": 164,
+      "total_frames": 231
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0008",
+      "median_hz": 167.7330568647733,
+      "voiced_frames": 184,
+      "total_frames": 300
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0011",
+      "median_hz": 182.88058919173787,
+      "voiced_frames": 143,
+      "total_frames": 203
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0014",
+      "median_hz": 163.16235159634647,
+      "voiced_frames": 165,
+      "total_frames": 279
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0018",
+      "median_hz": 154.66868520852304,
+      "voiced_frames": 173,
+      "total_frames": 329
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0022",
+      "median_hz": 172.03409317224515,
+      "voiced_frames": 216,
+      "total_frames": 353
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0024",
+      "median_hz": 172.81067592847398,
+      "voiced_frames": 175,
+      "total_frames": 272
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0026",
+      "median_hz": 159.91043248422972,
+      "voiced_frames": 192,
+      "total_frames": 285
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0027",
+      "median_hz": 161.41805185408572,
+      "voiced_frames": 152,
+      "total_frames": 258
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0033",
+      "median_hz": 169.86641499576191,
+      "voiced_frames": 159,
+      "total_frames": 223
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0034",
+      "median_hz": 147.55005202371922,
+      "voiced_frames": 161,
+      "total_frames": 271
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0035",
+      "median_hz": 154.65625994901058,
+      "voiced_frames": 143,
+      "total_frames": 208
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0036",
+      "median_hz": 161.6943954315837,
+      "voiced_frames": 273,
+      "total_frames": 329
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0042",
+      "median_hz": 172.04723100603638,
+      "voiced_frames": 155,
+      "total_frames": 229
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0045",
+      "median_hz": 173.4131885061966,
+      "voiced_frames": 136,
+      "total_frames": 208
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0048",
+      "median_hz": 182.94092897759145,
+      "voiced_frames": 143,
+      "total_frames": 195
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0049",
+      "median_hz": 167.69213264444767,
+      "voiced_frames": 164,
+      "total_frames": 236
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0051",
+      "median_hz": 168.8894506292966,
+      "voiced_frames": 171,
+      "total_frames": 209
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0053",
+      "median_hz": 155.33717900883786,
+      "voiced_frames": 216,
+      "total_frames": 310
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0068",
+      "median_hz": 172.91266576865706,
+      "voiced_frames": 210,
+      "total_frames": 279
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0071",
+      "median_hz": 168.62030670336844,
+      "voiced_frames": 172,
+      "total_frames": 252
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0073",
+      "median_hz": 202.7341208180962,
+      "voiced_frames": 192,
+      "total_frames": 293
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0080",
+      "median_hz": 160.53899114654274,
+      "voiced_frames": 199,
+      "total_frames": 324
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0084",
+      "median_hz": 157.86457427548353,
+      "voiced_frames": 198,
+      "total_frames": 274
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0085",
+      "median_hz": 181.493256806698,
+      "voiced_frames": 169,
+      "total_frames": 236
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0086",
+      "median_hz": 161.33550759350368,
+      "voiced_frames": 214,
+      "total_frames": 301
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0087",
+      "median_hz": 157.71709524829075,
+      "voiced_frames": 185,
+      "total_frames": 258
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0088",
+      "median_hz": 151.39709579832885,
+      "voiced_frames": 185,
+      "total_frames": 238
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0096",
+      "median_hz": 172.22073061748543,
+      "voiced_frames": 182,
+      "total_frames": 251
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0100",
+      "median_hz": 174.1351049949343,
+      "voiced_frames": 162,
+      "total_frames": 267
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0101",
+      "median_hz": 174.7603770759744,
+      "voiced_frames": 132,
+      "total_frames": 214
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0106",
+      "median_hz": 162.99787302083587,
+      "voiced_frames": 186,
+      "total_frames": 247
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0111",
+      "median_hz": 164.21755692054006,
+      "voiced_frames": 192,
+      "total_frames": 258
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0114",
+      "median_hz": 159.30939357362251,
+      "voiced_frames": 152,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0115",
+      "median_hz": 157.6851199296589,
+      "voiced_frames": 149,
+      "total_frames": 249
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0117",
+      "median_hz": 165.42600422450442,
+      "voiced_frames": 150,
+      "total_frames": 322
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0120",
+      "median_hz": 169.3600174838133,
+      "voiced_frames": 175,
+      "total_frames": 235
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0121",
+      "median_hz": 170.9964921507307,
+      "voiced_frames": 167,
+      "total_frames": 223
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0124",
+      "median_hz": 170.46792092672922,
+      "voiced_frames": 208,
+      "total_frames": 332
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0125",
+      "median_hz": 170.06541389413317,
+      "voiced_frames": 154,
+      "total_frames": 221
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0126",
+      "median_hz": 162.83559117182608,
+      "voiced_frames": 209,
+      "total_frames": 267
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0130",
+      "median_hz": 171.79586723296114,
+      "voiced_frames": 177,
+      "total_frames": 326
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0131",
+      "median_hz": 163.09656023493986,
+      "voiced_frames": 171,
+      "total_frames": 309
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0132",
+      "median_hz": 191.99403153701863,
+      "voiced_frames": 154,
+      "total_frames": 214
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0133",
+      "median_hz": 158.39669835665833,
+      "voiced_frames": 224,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0135",
+      "median_hz": 171.86743278218503,
+      "voiced_frames": 164,
+      "total_frames": 269
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0136",
+      "median_hz": 148.19523195372886,
+      "voiced_frames": 184,
+      "total_frames": 251
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0148",
+      "median_hz": 164.1521197039974,
+      "voiced_frames": 204,
+      "total_frames": 281
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0149",
+      "median_hz": 154.4409730718403,
+      "voiced_frames": 181,
+      "total_frames": 252
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0154",
+      "median_hz": 176.87368043755143,
+      "voiced_frames": 140,
+      "total_frames": 238
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0158",
+      "median_hz": 178.94341547250934,
+      "voiced_frames": 155,
+      "total_frames": 238
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0162",
+      "median_hz": 150.727092184934,
+      "voiced_frames": 192,
+      "total_frames": 315
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0171",
+      "median_hz": 151.5447188191032,
+      "voiced_frames": 228,
+      "total_frames": 309
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0172",
+      "median_hz": 174.24599292020224,
+      "voiced_frames": 184,
+      "total_frames": 253
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0177",
+      "median_hz": 168.02881502393342,
+      "voiced_frames": 202,
+      "total_frames": 238
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0180",
+      "median_hz": 162.47248495008455,
+      "voiced_frames": 229,
+      "total_frames": 309
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0181",
+      "median_hz": 169.8961947019984,
+      "voiced_frames": 164,
+      "total_frames": 258
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0187",
+      "median_hz": 148.57147892757385,
+      "voiced_frames": 140,
+      "total_frames": 225
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0193",
+      "median_hz": 163.86590710816148,
+      "voiced_frames": 204,
+      "total_frames": 309
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0198",
+      "median_hz": 156.85597135051347,
+      "voiced_frames": 168,
+      "total_frames": 222
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0201",
+      "median_hz": 158.03914982176212,
+      "voiced_frames": 186,
+      "total_frames": 379
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0202",
+      "median_hz": 163.2053547417795,
+      "voiced_frames": 165,
+      "total_frames": 236
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0205",
+      "median_hz": 172.32381379954086,
+      "voiced_frames": 195,
+      "total_frames": 263
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0206",
+      "median_hz": 160.57030284142658,
+      "voiced_frames": 156,
+      "total_frames": 239
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0210",
+      "median_hz": 148.4137346823711,
+      "voiced_frames": 160,
+      "total_frames": 249
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0217",
+      "median_hz": 172.75197508713717,
+      "voiced_frames": 228,
+      "total_frames": 314
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0223",
+      "median_hz": 153.02447405270587,
+      "voiced_frames": 154,
+      "total_frames": 246
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0224",
+      "median_hz": 170.25060547014724,
+      "voiced_frames": 129,
+      "total_frames": 237
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0226",
+      "median_hz": 172.87454549268028,
+      "voiced_frames": 176,
+      "total_frames": 225
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0234",
+      "median_hz": 155.5642617451282,
+      "voiced_frames": 191,
+      "total_frames": 321
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0235",
+      "median_hz": 151.69654194757254,
+      "voiced_frames": 254,
+      "total_frames": 418
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0236",
+      "median_hz": 160.9974860187155,
+      "voiced_frames": 172,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0241",
+      "median_hz": 162.5470403291103,
+      "voiced_frames": 187,
+      "total_frames": 282
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0242",
+      "median_hz": 170.57497541497736,
+      "voiced_frames": 166,
+      "total_frames": 231
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0244",
+      "median_hz": 160.90080308692032,
+      "voiced_frames": 178,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0247",
+      "median_hz": 163.14811873088425,
+      "voiced_frames": 176,
+      "total_frames": 244
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0249",
+      "median_hz": 183.32533265073033,
+      "voiced_frames": 168,
+      "total_frames": 245
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0250",
+      "median_hz": 166.1301142741567,
+      "voiced_frames": 187,
+      "total_frames": 319
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0252",
+      "median_hz": 174.61109793927946,
+      "voiced_frames": 219,
+      "total_frames": 310
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0261",
+      "median_hz": 151.59222693008743,
+      "voiced_frames": 217,
+      "total_frames": 301
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0263",
+      "median_hz": 171.00918106969544,
+      "voiced_frames": 139,
+      "total_frames": 229
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0268",
+      "median_hz": 172.64557434185434,
+      "voiced_frames": 128,
+      "total_frames": 231
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0269",
+      "median_hz": 173.73465689409883,
+      "voiced_frames": 179,
+      "total_frames": 246
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0272",
+      "median_hz": 149.28864265984626,
+      "voiced_frames": 169,
+      "total_frames": 206
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0278",
+      "median_hz": 190.06571722436294,
+      "voiced_frames": 248,
+      "total_frames": 348
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0279",
+      "median_hz": 152.4911791737867,
+      "voiced_frames": 147,
+      "total_frames": 231
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0287",
+      "median_hz": 162.1430686648886,
+      "voiced_frames": 158,
+      "total_frames": 231
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0290",
+      "median_hz": 169.2876264299748,
+      "voiced_frames": 175,
+      "total_frames": 243
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0293",
+      "median_hz": 168.80561986348988,
+      "voiced_frames": 228,
+      "total_frames": 304
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0295",
+      "median_hz": 169.06588103285026,
+      "voiced_frames": 198,
+      "total_frames": 261
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0297",
+      "median_hz": 163.3505994993566,
+      "voiced_frames": 154,
+      "total_frames": 258
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0298",
+      "median_hz": 171.43951054758116,
+      "voiced_frames": 178,
+      "total_frames": 221
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0299",
+      "median_hz": 182.69348060729928,
+      "voiced_frames": 171,
+      "total_frames": 281
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0307",
+      "median_hz": 159.15673159497408,
+      "voiced_frames": 158,
+      "total_frames": 221
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0308",
+      "median_hz": 181.9792795165733,
+      "voiced_frames": 173,
+      "total_frames": 274
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0309",
+      "median_hz": 173.47728822349202,
+      "voiced_frames": 135,
+      "total_frames": 227
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0312",
+      "median_hz": 168.35345052327457,
+      "voiced_frames": 159,
+      "total_frames": 257
+    },
+    {
+      "condition": "adapted_train",
+      "id": "train_0319",
+      "median_hz": 157.17200054750606,
+      "voiced_frames": 154,
+      "total_frames": 227
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0001",
+      "median_hz": 174.551976444541,
+      "voiced_frames": 249,
+      "total_frames": 375
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0002",
+      "median_hz": 176.6724774528697,
+      "voiced_frames": 183,
+      "total_frames": 274
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0003",
+      "median_hz": 169.61402723944573,
+      "voiced_frames": 245,
+      "total_frames": 325
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0004",
+      "median_hz": 179.339741912678,
+      "voiced_frames": 176,
+      "total_frames": 316
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0005",
+      "median_hz": 179.46845933110887,
+      "voiced_frames": 167,
+      "total_frames": 275
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0006",
+      "median_hz": 189.0098880826711,
+      "voiced_frames": 142,
+      "total_frames": 253
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0007",
+      "median_hz": 208.6206097451514,
+      "voiced_frames": 166,
+      "total_frames": 243
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0008",
+      "median_hz": 173.42444888435804,
+      "voiced_frames": 193,
+      "total_frames": 312
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0009",
+      "median_hz": 172.16377398035786,
+      "voiced_frames": 206,
+      "total_frames": 365
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0010",
+      "median_hz": 179.2785206817968,
+      "voiced_frames": 205,
+      "total_frames": 302
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0011",
+      "median_hz": 173.79914482122675,
+      "voiced_frames": 237,
+      "total_frames": 289
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0012",
+      "median_hz": 175.47203109211995,
+      "voiced_frames": 198,
+      "total_frames": 322
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0013",
+      "median_hz": 171.31540006875704,
+      "voiced_frames": 168,
+      "total_frames": 301
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0014",
+      "median_hz": 160.13688140928113,
+      "voiced_frames": 197,
+      "total_frames": 256
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0015",
+      "median_hz": 169.7043102115195,
+      "voiced_frames": 234,
+      "total_frames": 354
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0016",
+      "median_hz": 165.24510440940784,
+      "voiced_frames": 179,
+      "total_frames": 254
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0017",
+      "median_hz": 167.87581663529463,
+      "voiced_frames": 186,
+      "total_frames": 307
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0018",
+      "median_hz": 173.3274941581122,
+      "voiced_frames": 215,
+      "total_frames": 272
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0019",
+      "median_hz": 171.20958480827235,
+      "voiced_frames": 197,
+      "total_frames": 343
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0020",
+      "median_hz": 172.2016024462294,
+      "voiced_frames": 212,
+      "total_frames": 337
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0021",
+      "median_hz": 176.33776869175725,
+      "voiced_frames": 235,
+      "total_frames": 362
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0022",
+      "median_hz": 179.85206277744018,
+      "voiced_frames": 177,
+      "total_frames": 287
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0023",
+      "median_hz": 175.4132850794877,
+      "voiced_frames": 186,
+      "total_frames": 323
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0024",
+      "median_hz": 172.94839991796036,
+      "voiced_frames": 189,
+      "total_frames": 319
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0025",
+      "median_hz": 184.5604809491757,
+      "voiced_frames": 179,
+      "total_frames": 238
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0026",
+      "median_hz": 173.72966894198717,
+      "voiced_frames": 201,
+      "total_frames": 304
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0027",
+      "median_hz": 179.4815986498986,
+      "voiced_frames": 187,
+      "total_frames": 279
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0028",
+      "median_hz": 178.88221491308644,
+      "voiced_frames": 194,
+      "total_frames": 274
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0029",
+      "median_hz": 171.55109085447305,
+      "voiced_frames": 174,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0030",
+      "median_hz": 181.13564251012858,
+      "voiced_frames": 177,
+      "total_frames": 331
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0031",
+      "median_hz": 178.2671139546205,
+      "voiced_frames": 219,
+      "total_frames": 322
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0032",
+      "median_hz": 170.62464475706525,
+      "voiced_frames": 214,
+      "total_frames": 326
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0033",
+      "median_hz": 173.14092888772413,
+      "voiced_frames": 238,
+      "total_frames": 341
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0034",
+      "median_hz": 164.55172786672824,
+      "voiced_frames": 212,
+      "total_frames": 326
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0035",
+      "median_hz": 189.0546645867211,
+      "voiced_frames": 187,
+      "total_frames": 326
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0036",
+      "median_hz": 179.84727326854295,
+      "voiced_frames": 162,
+      "total_frames": 224
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0037",
+      "median_hz": 184.31990129025314,
+      "voiced_frames": 228,
+      "total_frames": 314
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0038",
+      "median_hz": 168.87063730571842,
+      "voiced_frames": 192,
+      "total_frames": 361
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0039",
+      "median_hz": 194.50882893179585,
+      "voiced_frames": 157,
+      "total_frames": 274
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0040",
+      "median_hz": 168.81043387129213,
+      "voiced_frames": 190,
+      "total_frames": 299
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0041",
+      "median_hz": 153.52770629565043,
+      "voiced_frames": 150,
+      "total_frames": 279
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0042",
+      "median_hz": 160.58798206799923,
+      "voiced_frames": 208,
+      "total_frames": 293
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0043",
+      "median_hz": 166.93619696493613,
+      "voiced_frames": 168,
+      "total_frames": 267
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0044",
+      "median_hz": 172.74373467167786,
+      "voiced_frames": 162,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0045",
+      "median_hz": 171.4733684174456,
+      "voiced_frames": 231,
+      "total_frames": 353
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0046",
+      "median_hz": 172.3632430286197,
+      "voiced_frames": 166,
+      "total_frames": 236
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0047",
+      "median_hz": 179.18871241517996,
+      "voiced_frames": 174,
+      "total_frames": 243
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0048",
+      "median_hz": 187.70364044615678,
+      "voiced_frames": 171,
+      "total_frames": 276
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0049",
+      "median_hz": 172.19385208064142,
+      "voiced_frames": 200,
+      "total_frames": 316
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0050",
+      "median_hz": 177.57773440461747,
+      "voiced_frames": 189,
+      "total_frames": 265
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0051",
+      "median_hz": 185.31635757341706,
+      "voiced_frames": 189,
+      "total_frames": 286
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0052",
+      "median_hz": 174.5851665916645,
+      "voiced_frames": 187,
+      "total_frames": 280
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0053",
+      "median_hz": 168.19212265544434,
+      "voiced_frames": 173,
+      "total_frames": 314
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0054",
+      "median_hz": 175.99135180229413,
+      "voiced_frames": 195,
+      "total_frames": 268
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0055",
+      "median_hz": 167.15023063810915,
+      "voiced_frames": 219,
+      "total_frames": 302
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0056",
+      "median_hz": 172.79477770894437,
+      "voiced_frames": 222,
+      "total_frames": 280
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0057",
+      "median_hz": 175.98423447587396,
+      "voiced_frames": 192,
+      "total_frames": 302
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0058",
+      "median_hz": 182.87769312748003,
+      "voiced_frames": 148,
+      "total_frames": 273
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0059",
+      "median_hz": 193.12973724473855,
+      "voiced_frames": 177,
+      "total_frames": 256
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0060",
+      "median_hz": 178.77682497229173,
+      "voiced_frames": 181,
+      "total_frames": 263
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0061",
+      "median_hz": 169.4069410356226,
+      "voiced_frames": 200,
+      "total_frames": 288
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0062",
+      "median_hz": 177.95428114681314,
+      "voiced_frames": 221,
+      "total_frames": 287
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0063",
+      "median_hz": 160.66601029972944,
+      "voiced_frames": 179,
+      "total_frames": 340
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0064",
+      "median_hz": 173.57290680757222,
+      "voiced_frames": 190,
+      "total_frames": 325
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0065",
+      "median_hz": 178.62090446046443,
+      "voiced_frames": 208,
+      "total_frames": 316
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0066",
+      "median_hz": 179.3729680089212,
+      "voiced_frames": 180,
+      "total_frames": 239
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0067",
+      "median_hz": 178.8441698013526,
+      "voiced_frames": 182,
+      "total_frames": 307
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0068",
+      "median_hz": 166.65453158857383,
+      "voiced_frames": 222,
+      "total_frames": 268
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0069",
+      "median_hz": 173.29698351522634,
+      "voiced_frames": 203,
+      "total_frames": 260
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0070",
+      "median_hz": 172.55652330016227,
+      "voiced_frames": 181,
+      "total_frames": 318
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0071",
+      "median_hz": 175.12974801422916,
+      "voiced_frames": 183,
+      "total_frames": 285
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0072",
+      "median_hz": 169.752556358036,
+      "voiced_frames": 222,
+      "total_frames": 360
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0073",
+      "median_hz": 189.8697535774137,
+      "voiced_frames": 174,
+      "total_frames": 355
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0074",
+      "median_hz": 165.6468778809462,
+      "voiced_frames": 209,
+      "total_frames": 287
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0075",
+      "median_hz": 179.51916988978695,
+      "voiced_frames": 174,
+      "total_frames": 339
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0076",
+      "median_hz": 179.26331693717614,
+      "voiced_frames": 243,
+      "total_frames": 341
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0077",
+      "median_hz": 177.63416684346282,
+      "voiced_frames": 164,
+      "total_frames": 348
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0078",
+      "median_hz": 180.14168882972754,
+      "voiced_frames": 198,
+      "total_frames": 227
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0079",
+      "median_hz": 178.00253754242374,
+      "voiced_frames": 194,
+      "total_frames": 290
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0080",
+      "median_hz": 200.06527930071996,
+      "voiced_frames": 199,
+      "total_frames": 300
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0081",
+      "median_hz": 174.71369673912918,
+      "voiced_frames": 163,
+      "total_frames": 261
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0082",
+      "median_hz": 160.9836793866873,
+      "voiced_frames": 142,
+      "total_frames": 223
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0083",
+      "median_hz": 171.1454747301023,
+      "voiced_frames": 218,
+      "total_frames": 359
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0084",
+      "median_hz": 174.44285263989667,
+      "voiced_frames": 179,
+      "total_frames": 278
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0085",
+      "median_hz": 180.0563385871603,
+      "voiced_frames": 189,
+      "total_frames": 275
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0086",
+      "median_hz": 178.27982777445754,
+      "voiced_frames": 182,
+      "total_frames": 267
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0087",
+      "median_hz": 173.8348581094187,
+      "voiced_frames": 184,
+      "total_frames": 265
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0088",
+      "median_hz": 188.49431032691567,
+      "voiced_frames": 203,
+      "total_frames": 285
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0089",
+      "median_hz": 177.38556217619308,
+      "voiced_frames": 252,
+      "total_frames": 297
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0090",
+      "median_hz": 175.30591326652444,
+      "voiced_frames": 194,
+      "total_frames": 305
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0091",
+      "median_hz": 176.71650676747328,
+      "voiced_frames": 185,
+      "total_frames": 299
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0092",
+      "median_hz": 160.90471962323323,
+      "voiced_frames": 228,
+      "total_frames": 373
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0093",
+      "median_hz": 176.98119836670043,
+      "voiced_frames": 225,
+      "total_frames": 315
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0094",
+      "median_hz": 178.59772636797706,
+      "voiced_frames": 157,
+      "total_frames": 247
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0095",
+      "median_hz": 169.31929008187007,
+      "voiced_frames": 191,
+      "total_frames": 323
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0096",
+      "median_hz": 178.43132213576283,
+      "voiced_frames": 217,
+      "total_frames": 343
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0097",
+      "median_hz": 177.67784359171762,
+      "voiced_frames": 189,
+      "total_frames": 299
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0098",
+      "median_hz": 182.73793904026746,
+      "voiced_frames": 245,
+      "total_frames": 355
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0099",
+      "median_hz": 168.58750705174313,
+      "voiced_frames": 230,
+      "total_frames": 330
+    },
+    {
+      "condition": "base_test",
+      "id": "test_0100",
+      "median_hz": 180.22803671304837,
+      "voiced_frames": 178,
+      "total_frames": 242
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0001",
+      "median_hz": 166.925894174936,
+      "voiced_frames": 240,
+      "total_frames": 375
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0002",
+      "median_hz": 164.54078720026547,
+      "voiced_frames": 182,
+      "total_frames": 274
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0003",
+      "median_hz": 157.67178156438518,
+      "voiced_frames": 255,
+      "total_frames": 325
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0004",
+      "median_hz": 166.20881358947523,
+      "voiced_frames": 179,
+      "total_frames": 316
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0005",
+      "median_hz": 171.84048802423567,
+      "voiced_frames": 173,
+      "total_frames": 275
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0006",
+      "median_hz": 175.17224625451735,
+      "voiced_frames": 150,
+      "total_frames": 253
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0007",
+      "median_hz": 195.46167544827836,
+      "voiced_frames": 172,
+      "total_frames": 243
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0008",
+      "median_hz": 159.874727477294,
+      "voiced_frames": 198,
+      "total_frames": 312
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0009",
+      "median_hz": 159.78049581891108,
+      "voiced_frames": 216,
+      "total_frames": 365
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0010",
+      "median_hz": 169.9539321329735,
+      "voiced_frames": 225,
+      "total_frames": 302
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0011",
+      "median_hz": 163.38558678925483,
+      "voiced_frames": 238,
+      "total_frames": 289
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0012",
+      "median_hz": 161.44870996745004,
+      "voiced_frames": 204,
+      "total_frames": 322
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0013",
+      "median_hz": 160.14271016330557,
+      "voiced_frames": 165,
+      "total_frames": 301
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0014",
+      "median_hz": 149.05173682680157,
+      "voiced_frames": 197,
+      "total_frames": 256
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0015",
+      "median_hz": 158.8686575150401,
+      "voiced_frames": 236,
+      "total_frames": 354
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0016",
+      "median_hz": 152.8774360153378,
+      "voiced_frames": 178,
+      "total_frames": 254
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0017",
+      "median_hz": 155.40668090285837,
+      "voiced_frames": 183,
+      "total_frames": 307
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0018",
+      "median_hz": 162.18641799082522,
+      "voiced_frames": 216,
+      "total_frames": 272
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0019",
+      "median_hz": 162.4399023703757,
+      "voiced_frames": 193,
+      "total_frames": 343
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0020",
+      "median_hz": 159.28147914437218,
+      "voiced_frames": 221,
+      "total_frames": 337
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0021",
+      "median_hz": 164.90636550043118,
+      "voiced_frames": 243,
+      "total_frames": 362
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0022",
+      "median_hz": 167.35810259906825,
+      "voiced_frames": 185,
+      "total_frames": 287
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0023",
+      "median_hz": 165.06183482006995,
+      "voiced_frames": 193,
+      "total_frames": 323
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0024",
+      "median_hz": 161.98537410448907,
+      "voiced_frames": 201,
+      "total_frames": 319
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0025",
+      "median_hz": 171.829602451101,
+      "voiced_frames": 185,
+      "total_frames": 238
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0026",
+      "median_hz": 163.14963224255746,
+      "voiced_frames": 220,
+      "total_frames": 304
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0027",
+      "median_hz": 167.16848342485358,
+      "voiced_frames": 201,
+      "total_frames": 279
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0028",
+      "median_hz": 169.85081778390258,
+      "voiced_frames": 198,
+      "total_frames": 274
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0029",
+      "median_hz": 162.09050143192673,
+      "voiced_frames": 176,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0030",
+      "median_hz": 170.91939383803205,
+      "voiced_frames": 185,
+      "total_frames": 331
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0031",
+      "median_hz": 163.84350232004778,
+      "voiced_frames": 230,
+      "total_frames": 322
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0032",
+      "median_hz": 159.54265424742698,
+      "voiced_frames": 213,
+      "total_frames": 326
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0033",
+      "median_hz": 161.9436781856985,
+      "voiced_frames": 260,
+      "total_frames": 341
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0034",
+      "median_hz": 150.8689542515564,
+      "voiced_frames": 233,
+      "total_frames": 326
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0035",
+      "median_hz": 175.14699528568522,
+      "voiced_frames": 205,
+      "total_frames": 326
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0036",
+      "median_hz": 168.3039826173926,
+      "voiced_frames": 167,
+      "total_frames": 224
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0037",
+      "median_hz": 172.35294222322617,
+      "voiced_frames": 227,
+      "total_frames": 314
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0038",
+      "median_hz": 153.90746786167824,
+      "voiced_frames": 202,
+      "total_frames": 361
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0039",
+      "median_hz": 184.32541427836048,
+      "voiced_frames": 153,
+      "total_frames": 274
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0040",
+      "median_hz": 155.9177227777501,
+      "voiced_frames": 196,
+      "total_frames": 299
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0041",
+      "median_hz": 142.30769928201568,
+      "voiced_frames": 159,
+      "total_frames": 279
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0042",
+      "median_hz": 150.5148892492393,
+      "voiced_frames": 208,
+      "total_frames": 293
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0043",
+      "median_hz": 152.9928053813967,
+      "voiced_frames": 172,
+      "total_frames": 267
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0044",
+      "median_hz": 160.4769896473337,
+      "voiced_frames": 158,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0045",
+      "median_hz": 157.7924809326483,
+      "voiced_frames": 233,
+      "total_frames": 353
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0046",
+      "median_hz": 158.78154659424996,
+      "voiced_frames": 173,
+      "total_frames": 236
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0047",
+      "median_hz": 170.4163108156971,
+      "voiced_frames": 178,
+      "total_frames": 243
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0048",
+      "median_hz": 174.43554816578285,
+      "voiced_frames": 180,
+      "total_frames": 276
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0049",
+      "median_hz": 163.4067609310943,
+      "voiced_frames": 204,
+      "total_frames": 316
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0050",
+      "median_hz": 165.57263222849193,
+      "voiced_frames": 197,
+      "total_frames": 265
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0051",
+      "median_hz": 172.05579901240682,
+      "voiced_frames": 193,
+      "total_frames": 286
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0052",
+      "median_hz": 163.6953476155702,
+      "voiced_frames": 194,
+      "total_frames": 280
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0053",
+      "median_hz": 155.45059293045455,
+      "voiced_frames": 181,
+      "total_frames": 314
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0054",
+      "median_hz": 165.7526870581389,
+      "voiced_frames": 202,
+      "total_frames": 268
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0055",
+      "median_hz": 154.94894620863911,
+      "voiced_frames": 219,
+      "total_frames": 302
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0056",
+      "median_hz": 161.38961979198734,
+      "voiced_frames": 229,
+      "total_frames": 280
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0057",
+      "median_hz": 163.26849232637852,
+      "voiced_frames": 200,
+      "total_frames": 302
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0058",
+      "median_hz": 171.89151927458096,
+      "voiced_frames": 161,
+      "total_frames": 273
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0059",
+      "median_hz": 182.56555587407706,
+      "voiced_frames": 182,
+      "total_frames": 256
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0060",
+      "median_hz": 170.74974128307593,
+      "voiced_frames": 184,
+      "total_frames": 263
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0061",
+      "median_hz": 156.74775057369635,
+      "voiced_frames": 200,
+      "total_frames": 288
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0062",
+      "median_hz": 167.81617415663635,
+      "voiced_frames": 229,
+      "total_frames": 287
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0063",
+      "median_hz": 150.31569100621562,
+      "voiced_frames": 193,
+      "total_frames": 340
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0064",
+      "median_hz": 155.5308983839088,
+      "voiced_frames": 197,
+      "total_frames": 325
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0065",
+      "median_hz": 166.0082465645222,
+      "voiced_frames": 215,
+      "total_frames": 316
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0066",
+      "median_hz": 171.6726640323352,
+      "voiced_frames": 184,
+      "total_frames": 239
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0067",
+      "median_hz": 168.66805472652135,
+      "voiced_frames": 186,
+      "total_frames": 307
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0068",
+      "median_hz": 158.1751795383198,
+      "voiced_frames": 208,
+      "total_frames": 268
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0069",
+      "median_hz": 161.89883386049462,
+      "voiced_frames": 202,
+      "total_frames": 260
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0070",
+      "median_hz": 161.26397493931773,
+      "voiced_frames": 185,
+      "total_frames": 318
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0071",
+      "median_hz": 160.4526079732588,
+      "voiced_frames": 188,
+      "total_frames": 285
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0072",
+      "median_hz": 158.5367453376175,
+      "voiced_frames": 226,
+      "total_frames": 360
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0073",
+      "median_hz": 173.92371612851124,
+      "voiced_frames": 210,
+      "total_frames": 355
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0074",
+      "median_hz": 154.1651634470838,
+      "voiced_frames": 208,
+      "total_frames": 287
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0075",
+      "median_hz": 170.4462737016737,
+      "voiced_frames": 176,
+      "total_frames": 339
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0076",
+      "median_hz": 171.48912367787432,
+      "voiced_frames": 257,
+      "total_frames": 341
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0077",
+      "median_hz": 170.79171062096592,
+      "voiced_frames": 171,
+      "total_frames": 348
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0078",
+      "median_hz": 171.43835484704653,
+      "voiced_frames": 197,
+      "total_frames": 227
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0079",
+      "median_hz": 164.82692762429056,
+      "voiced_frames": 208,
+      "total_frames": 290
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0080",
+      "median_hz": 190.29583943790303,
+      "voiced_frames": 213,
+      "total_frames": 300
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0081",
+      "median_hz": 159.39147588331173,
+      "voiced_frames": 180,
+      "total_frames": 261
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0082",
+      "median_hz": 148.95489108834005,
+      "voiced_frames": 149,
+      "total_frames": 223
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0083",
+      "median_hz": 160.91455102173924,
+      "voiced_frames": 234,
+      "total_frames": 359
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0084",
+      "median_hz": 162.71059642806267,
+      "voiced_frames": 185,
+      "total_frames": 278
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0085",
+      "median_hz": 169.3916916001757,
+      "voiced_frames": 195,
+      "total_frames": 275
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0086",
+      "median_hz": 171.9068988535167,
+      "voiced_frames": 188,
+      "total_frames": 267
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0087",
+      "median_hz": 162.5368871877789,
+      "voiced_frames": 182,
+      "total_frames": 265
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0088",
+      "median_hz": 172.97548783942463,
+      "voiced_frames": 199,
+      "total_frames": 285
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0089",
+      "median_hz": 164.13296701316239,
+      "voiced_frames": 249,
+      "total_frames": 297
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0090",
+      "median_hz": 163.9958380617026,
+      "voiced_frames": 202,
+      "total_frames": 305
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0091",
+      "median_hz": 166.57371271136276,
+      "voiced_frames": 201,
+      "total_frames": 299
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0092",
+      "median_hz": 150.9188710122559,
+      "voiced_frames": 216,
+      "total_frames": 373
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0093",
+      "median_hz": 165.26606375925218,
+      "voiced_frames": 235,
+      "total_frames": 315
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0094",
+      "median_hz": 171.3508619268221,
+      "voiced_frames": 171,
+      "total_frames": 247
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0095",
+      "median_hz": 156.0845201717193,
+      "voiced_frames": 196,
+      "total_frames": 323
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0096",
+      "median_hz": 167.93967977670374,
+      "voiced_frames": 223,
+      "total_frames": 343
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0097",
+      "median_hz": 170.32543095329157,
+      "voiced_frames": 190,
+      "total_frames": 299
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0098",
+      "median_hz": 171.03412534547078,
+      "voiced_frames": 260,
+      "total_frames": 355
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0099",
+      "median_hz": 161.17648094807117,
+      "voiced_frames": 237,
+      "total_frames": 330
+    },
+    {
+      "condition": "adapted_test",
+      "id": "test_0100",
+      "median_hz": 166.80216365546724,
+      "voiced_frames": 177,
+      "total_frames": 242
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "method": "NISQA-TTS v1.0",
+  "quantity": "machine-predicted naturalness (MOS scale)",
+  "source": "https://github.com/gabrielmittag/NISQA/tree/fe84f0f252abec382b24367d5b22498a7ce34dbb",
+  "weights_sha256": "c556a954cd9536360b4fe6f524ad432816509cd22f436f345b281a7851360656",
+  "device": "cpu",
+  "selection": "Three ASR-ranked held-out pairs and one real same-session radio reference.",
+  "limitations": "Predicted ratings only. The selected examples are not a random evaluation sample. The authentic recording is outside the synthesized-speech target domain.",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "pandas": "2.3.1",
+    "scipy": "1.16.2",
+    "librosa": "0.9.2",
+    "numba": "0.61.2",
+    "resampy": "0.4.3",
+    "soundfile": "0.13.1",
+    "matplotlib": "3.10.6"
+  },
+  "items": [
+    {
+      "id": "test_0018",
+      "condition": "adapted",
+      "selection": "best",
+      "wav": "results/evaluation/examples/best_adapted_test_test_0018.wav",
+      "naturalness_prediction": 2.829451560974121,
+      "sha256": "19d50f7d85f36a0717b4203b925f10a850dc23623ebdde8ff9a6ed0734b4ab00"
+    },
+    {
+      "id": "test_0018",
+      "condition": "base",
+      "selection": "best",
+      "wav": "results/evaluation/examples/best_base_test_test_0018.wav",
+      "naturalness_prediction": 2.980400562286377,
+      "sha256": "76c343d9cd1d522e945d6627ce11b8b70ed977ae3d549232503bb3f29f180f0f"
+    },
+    {
+      "id": "test_0007",
+      "condition": "adapted",
+      "selection": "median",
+      "wav": "results/evaluation/examples/median_adapted_test_test_0007.wav",
+      "naturalness_prediction": 3.7165369987487793,
+      "sha256": "c24643cd6a8f24aed012c89fe2e2e54d0f6510a00025e22685c016afbe87fe17"
+    },
+    {
+      "id": "test_0007",
+      "condition": "base",
+      "selection": "median",
+      "wav": "results/evaluation/examples/median_base_test_test_0007.wav",
+      "naturalness_prediction": 4.244717597961426,
+      "sha256": "1d793518fab39c539fa6298f5ce998b610dcd38d894f946eb2a66fabb968552e"
+    },
+    {
+      "id": "test_0035",
+      "condition": "adapted",
+      "selection": "hardest",
+      "wav": "results/evaluation/examples/hardest_adapted_test_test_0035.wav",
+      "naturalness_prediction": 2.9598827362060547,
+      "sha256": "b4faffd5126acb52e78af53ed73b3183adcb9a6452dab055d89646ceb3e76e97"
+    },
+    {
+      "id": "test_0035",
+      "condition": "base",
+      "selection": "hardest",
+      "wav": "results/evaluation/examples/hardest_base_test_test_0035.wav",
+      "naturalness_prediction": 3.6524572372436523,
+      "sha256": "87add2c268215e9f259bd5352753174d5850fa862282f87813ed7b97c216ad31"
+    },
+    {
+      "id": "evaluation",
+      "condition": "authentic_radio",
+      "selection": "reference",
+      "wav": "data/reference/evaluation.wav",
+      "naturalness_prediction": 1.6091405153274536,
+      "sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61"
+    }
+  ]
+}

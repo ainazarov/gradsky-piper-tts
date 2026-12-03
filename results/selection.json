@@ -1,0 +1,51 @@
+{
+  "base": {
+    "utterances": 16,
+    "words": 85,
+    "errors": 16,
+    "wer": 0.18823529411764706,
+    "mean_cosine": 0.1496175150386989,
+    "model_sha256": "725d4dbbc113287ebed63a8afc05f679a8eed9a0824904901afb6144ffb62106"
+  },
+  "adapted": {
+    "utterances": 16,
+    "words": 85,
+    "errors": 14,
+    "wer": 0.16470588235294117,
+    "mean_cosine": 0.3005061559379101,
+    "model_sha256": "04b3296134c6b457746528bb5ea72d460f7016696473f3cbbac2a5c72dbe046b"
+  },
+  "teacher": {
+    "utterances": 16,
+    "words": 85,
+    "errors": 12,
+    "wer": 0.1411764705882353,
+    "mean_cosine": 0.35937365144491196
+  },
+  "selection": {
+    "split": "data/validation.jsonl",
+    "ids": [
+      "validation_0001",
+      "validation_0002",
+      "validation_0003",
+      "validation_0004",
+      "validation_0005",
+      "validation_0006",
+      "validation_0007",
+      "validation_0008",
+      "validation_0009",
+      "validation_0010",
+      "validation_0011",
+      "validation_0012",
+      "validation_0013",
+      "validation_0014",
+      "validation_0015",
+      "validation_0016"
+    ],
+    "minimum_cosine": 0.25449558324180543,
+    "maximum_wer": 0.25,
+    "accepted": true,
+    "metric": "minimum validation mel L1 by epoch, then development-set interpolation",
+    "calibration": "decoder_100"
+  }
+}

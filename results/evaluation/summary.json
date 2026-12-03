@@ -1,0 +1,233 @@
+{
+  "conditions": {
+    "teacher_train": {
+      "n": 100,
+      "words": 540,
+      "insertions": 5,
+      "deletions": 5,
+      "substitutions": 44,
+      "wer": 0.1,
+      "speaker_cosine_mean": 0.3650078767538071,
+      "speaker_cosine_median": 0.3655620664358139,
+      "exact_utterances": 67
+    },
+    "base_train": {
+      "n": 100,
+      "words": 540,
+      "insertions": 6,
+      "deletions": 11,
+      "substitutions": 49,
+      "wer": 0.12222222222222222,
+      "speaker_cosine_mean": 0.1553385182470083,
+      "speaker_cosine_median": 0.15612684190273285,
+      "exact_utterances": 61
+    },
+    "adapted_train": {
+      "n": 100,
+      "words": 540,
+      "insertions": 8,
+      "deletions": 12,
+      "substitutions": 67,
+      "wer": 0.16111111111111112,
+      "speaker_cosine_mean": 0.28346210666000843,
+      "speaker_cosine_median": 0.2924395948648453,
+      "exact_utterances": 48
+    },
+    "base_test": {
+      "n": 100,
+      "words": 615,
+      "insertions": 8,
+      "deletions": 8,
+      "substitutions": 81,
+      "wer": 0.15772357723577235,
+      "speaker_cosine_mean": 0.1585767365247011,
+      "speaker_cosine_median": 0.15640674531459808,
+      "exact_utterances": 43
+    },
+    "adapted_test": {
+      "n": 100,
+      "words": 615,
+      "insertions": 12,
+      "deletions": 10,
+      "substitutions": 98,
+      "wer": 0.1951219512195122,
+      "speaker_cosine_mean": 0.2985281583666801,
+      "speaker_cosine_median": 0.29541973769664764,
+      "exact_utterances": 34
+    }
+  },
+  "comparisons": {
+    "adapted_minus_teacher_train": {
+      "wer_delta": 0.06111111111111111,
+      "wer_delta_ci95": [
+        0.025876810062000807,
+        0.0958684074316225
+      ],
+      "speaker_cosine_delta": -0.08154577009379864,
+      "speaker_cosine_delta_ci95": [
+        -0.09983127968013288,
+        -0.06213485693559052
+      ]
+    },
+    "adapted_minus_base_train": {
+      "wer_delta": 0.03888888888888889,
+      "wer_delta_ci95": [
+        0.011277139477908253,
+        0.06642066420664207
+      ],
+      "speaker_cosine_delta": 0.12812358841300012,
+      "speaker_cosine_delta_ci95": [
+        0.11404690419323742,
+        0.1429046684000641
+      ]
+    },
+    "adapted_minus_base_test": {
+      "wer_delta": 0.03739837398373984,
+      "wer_delta_ci95": [
+        0.011589403973509934,
+        0.06579218330009536
+      ],
+      "speaker_cosine_delta": 0.13995142184197903,
+      "speaker_cosine_delta_ci95": [
+        0.12668155369907616,
+        0.15279642160795626
+      ]
+    }
+  },
+  "protocol": {
+    "teacher_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "reference": "data/reference/evaluation.wav",
+      "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 4,
+      "implementation_sha256": "a120d7181671da0c6183fdcbb42adaefdd93ad29d57550cb696305419bcf6659"
+    },
+    "base_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "reference": "data/reference/evaluation.wav",
+      "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 4,
+      "implementation_sha256": "a120d7181671da0c6183fdcbb42adaefdd93ad29d57550cb696305419bcf6659",
+      "model": "models/base.onnx",
+      "model_sha256": "725d4dbbc113287ebed63a8afc05f679a8eed9a0824904901afb6144ffb62106",
+      "config_sha256": "8174090e6d4e6de804f5017300f6904f12755d05cc479977b0401ff77e22c0ff"
+    },
+    "adapted_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "reference": "data/reference/evaluation.wav",
+      "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 4,
+      "implementation_sha256": "a120d7181671da0c6183fdcbb42adaefdd93ad29d57550cb696305419bcf6659",
+      "model": "models/voice.onnx",
+      "model_sha256": "04b3296134c6b457746528bb5ea72d460f7016696473f3cbbac2a5c72dbe046b",
+      "config_sha256": "ce9fe3ba8422d9dcdb60689c1504af33e0ff6c9b7f50813a5f40739bd34f4d2d"
+    },
+    "base_test": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "reference": "data/reference/evaluation.wav",
+      "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 4,
+      "implementation_sha256": "a120d7181671da0c6183fdcbb42adaefdd93ad29d57550cb696305419bcf6659",
+      "model": "models/base.onnx",
+      "model_sha256": "725d4dbbc113287ebed63a8afc05f679a8eed9a0824904901afb6144ffb62106",
+      "config_sha256": "8174090e6d4e6de804f5017300f6904f12755d05cc479977b0401ff77e22c0ff"
+    },
+    "adapted_test": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "reference": "data/reference/evaluation.wav",
+      "reference_sha256": "925b9d99d6fc7ef7aa08f09d1470b6ef1cd78201a441f233ff26fd1f41758a61",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 4,
+      "implementation_sha256": "a120d7181671da0c6183fdcbb42adaefdd93ad29d57550cb696305419bcf6659",
+      "model": "models/voice.onnx",
+      "model_sha256": "04b3296134c6b457746528bb5ea72d460f7016696473f3cbbac2a5c72dbe046b",
+      "config_sha256": "ce9fe3ba8422d9dcdb60689c1504af33e0ff6c9b7f50813a5f40739bd34f4d2d"
+    }
+  },
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 112
+}

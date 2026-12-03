@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+kaldi-native-fbank==1.22.3
+rapidfuzz==3.14.3
+# The training environment already supplies Piper, NumPy, SciPy,
+# SoundFile, ONNX Runtime and requests.
+praat-parselmouth==0.4.6
